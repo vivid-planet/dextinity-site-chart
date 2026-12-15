@@ -1,5 +1,11 @@
 # dextinity-site
 
+## 1.1.2
+
+### Patch Changes
+
+- 1700ccb: Add the chart repository as the chart's source, so that Renovate links pull requests for chart updates to the repository and shows the changelog
+
 ## 1.1.1
 
 ### Patch Changes
